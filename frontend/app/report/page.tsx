@@ -2,7 +2,7 @@
 
 import React, { useState, useRef } from "react";
 import Header from "@/components/common/Header";
-import { MessageCircle, MessageSquare, Paperclip } from "lucide-react";
+import { MessageSquare, Paperclip } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 
@@ -46,15 +46,7 @@ export default function ReportPage() {
       {/* Header */}
       <Header />
 
-      {/* Intro Section */}
-      {/* <section className="flex flex-col items-center text-center py-16 px-4 sm:px-6 lg:px-8"> 
-        <MessageSquare  size={38} className="text-blue-400 mb-4" />
-        <h1 className="text-3xl font-bold mb-3">Report an Issue</h1>
-        <p className="text-blue-200 max-w-xl">
-          Encountered a false positive? Found harmful content? Let our trust and
-          safety team know so we can improve our models.
-        </p>
-      </section> */}
+     
 
 <section className="flex flex-col items-center text-center py-16 px-4 sm:px-6 lg:px-8">
   {/* Icon with glowing square */}

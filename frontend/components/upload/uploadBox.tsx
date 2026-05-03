@@ -111,7 +111,7 @@ export default function UploadBox() {
     try {
       // REAL API CALL (NEW)
       const data = await detectDeepfake(file);
-      console.log("Backend Response:", data);
+  
      // const status = data.result; // "real" | "fake"
       // const percentage = Math.round((data.confidence || 0) * 100);
       // const percentage = Math.round(data.confidence || 0);

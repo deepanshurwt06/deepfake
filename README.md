@@ -1,1 +1,1 @@
-# deepfake video detecction system
+# deepfake video detection system
