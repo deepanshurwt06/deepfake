@@ -116,7 +116,7 @@ export default function HeroSection() {
             </Button>
           </Link>
 
-          <Link href="/how-it-works" className="w-full sm:w-auto">
+          <Link href="/about" className="w-full sm:w-auto">
             <Button
               variant="outline"
               size="lg"

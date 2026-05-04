@@ -119,7 +119,7 @@ export default function UploadBox() {
       
 
       const status = data.result.toLowerCase();
-      const percentage = Math.round(data.confidence);
+      const percentage = Math.round(data.confidence || 0) * 100;
 
       toast.success("Analysis complete! Redirecting to report...");
 
